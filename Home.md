@@ -1,1 +1,1 @@
-Welcome to the cross-fade-node wiki!
+![](https://github.com/altnode/cross-fade-node/wiki/images/cross-fade-node.png)
